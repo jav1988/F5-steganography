@@ -1,0 +1,14 @@
+# Compiled bytecode (build artifacts, except sun/ and java/security/ which
+# are bundled dependency classes shipped with the original project)
+*.class
+!sun/**
+!java/security/**
+
+# Test / runtime artifacts
+lopez.jpg
+output.txt
+*.bmp~
+
+# User test images
+1111.jpg
+123456.jpg

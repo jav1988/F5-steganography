@@ -1,4 +1,7 @@
 # Steganography Software F5
+
+F5 图像隐写算法的 Java 示例，可将文件嵌入 JPEG 图像，并用口令提取隐藏内容。此版本包含新版 JDK 兼容性修复，已在 JDK 21 上测试。
+
 [![Gitter](https://badges.gitter.im/Join Chat.svg)](https://gitter.im/matthewgao/F5-steganography?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 This package is meant to demonstrate a new steganographic algorithm.  It
